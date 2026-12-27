@@ -58,11 +58,9 @@ Me apasiona unir **software, teoría de control y hardware** para diseñar siste
 
 ### Proyectos destacados
 
-> *Actualmente organizando y publicando los proyectos de 4.º curso. Iré actualizando esta tabla a medida que los suba.*
-
 | Proyecto | Área | Tecnologías |
 | :--- | :--- | :--- |
-| *Próximamente* | Robótica móvil | `ROS 2` `C++` `Python` |
+| [**ESP32 + ROS 2 Differential-Drive Mobile Robot**](https://github.com/josemariamg18/esp32-ros2-differential-robot) — Robot móvil físico desde cero con PID dual a 50 Hz, micro-ROS, 3× US-016 y consola web PWA (`UMA//ROVER ROS2`) | Robótica móvil & Embebidos | `ROS 2` `micro-ROS` `ESP32` `C++` `Python` `PWA` |
 | *Próximamente* | Control automático | `MATLAB` `Python` |
 | *Próximamente* | Domótica | `Arduino` `C++` |
 
